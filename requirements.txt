@@ -1,0 +1,5 @@
+streamlit>=1.36
+google-genai>=1.0.0
+numpy>=1.26,<2
+plotly>=5.18.0
+scikit-learn>=1.3.0
